@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="search-box">
+            <input type="text" id="city-input" placeholder="Enter city name (e.g., Delhi, London, Tokyo)...">
+            <button id="search-btn">Search</button>
+        </div>
+        
+        <div class="loading" id="loading">
+            <div class="spinner"></div>
+            <p>Loading weather data...</p>
+        </div>
+        
+        <div class="error-message" id="error-message"></div>
+        
+        <div class="weather-info" id="weather-info">
+            <h1 class="city-name" id="city-name">Search for a city</h1>
+            <p class="date" id="date">--</p>
+            <div class="weather-icon" id="weather-icon">
+                <svg width="140" height="140" viewBox="0 0 64 64">
+                    <circle cx="32" cy="32" r="20" fill="#FFD700"/>
+                </svg>
+            </div>
+            <div class="temperature" id="temperature">--°C</div>
+            <div class="weather-description" id="weather-description">--</div>
+            
+            <div class="weather-details">
+                <div class="detail">
+                    <div class="detail-title">Humidity</div>
+                    <div class="detail-value" id="humidity">--%</div>
+                </div>
+                <div class="detail">
+                    <div class="detail-title">Wind Speed</div>
+                    <div class="detail-value" id="wind-speed">-- km/h</div>
+                </div>
+                <div class="detail">
+                    <div class="detail-title">Feels Like</div>
+                    <div class="detail-value" id="feels-like">--°C</div>
+                </div>
+                <div class="detail">
+                    <div class="detail-title">Pressure</div>
+                    <div class="detail-value" id="pressure">-- hPa</div>
+                </div>
+            </div>
+            
+            <div class="time-info" id="time-info"></div>
+        </div>
+    </div>
+
+    <script src="script.js">
+        
+    </script>
+</body>
+</html>
